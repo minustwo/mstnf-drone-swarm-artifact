@@ -1,0 +1,102 @@
+{
+  "generatedAt": "2026-05-06T12:24:49.941Z",
+  "benchmark": "mst-nf-drone-swarm-coordination",
+  "workload": {
+    "total": 150000,
+    "sectors": {
+      "urban-core": 116903,
+      "corridor-a": 18789,
+      "no-fly-test": 2290,
+      "rural-grid": 12018
+    },
+    "altitudeBands": {
+      "low": 110585,
+      "high": 6732,
+      "mid": 32683
+    },
+    "priorities": {
+      "inspection": 31723,
+      "survey": 69649,
+      "routine": 20993,
+      "safety": 11889,
+      "medical": 12207,
+      "emergency": 3539
+    },
+    "operations": {
+      "reserveAirspace": 88039,
+      "retryReserve": 12960,
+      "handoff": 1576,
+      "duplicateReserve": 8658,
+      "assignSurvey": 27955,
+      "deconflict": 4645,
+      "returnHome": 4254,
+      "emergencyLand": 1913
+    }
+  },
+  "baseline": {
+    "name": "baseline-cas-swarm",
+    "incoming": 150000,
+    "committed": 52468,
+    "rejected": 75017,
+    "absorbed": 22515,
+    "backendAttempts": 567163,
+    "casConflicts": 417163,
+    "retries": 417163,
+    "duplicateBackendAttempts": 97274,
+    "priorityInversions": 27305,
+    "unsafeReservations": 0,
+    "rejectedAfterWork": 75017,
+    "acceptedPriorityScore": 147230,
+    "residueCounts": {
+      "clean": 52468,
+      "geofence_conflict": 1596,
+      "duplicate_intent": 22515,
+      "airspace_conflict": 73421
+    },
+    "elapsedMs": 190,
+    "usefulQps": 276147,
+    "costPerUsefulCommit": 10.81
+  },
+  "mstnf": {
+    "name": "mst-nf-swarm",
+    "incoming": 150000,
+    "committed": 52468,
+    "rejected": 75017,
+    "absorbed": 22515,
+    "backendAttempts": 52468,
+    "casConflicts": 0,
+    "retries": 0,
+    "duplicateBackendAttempts": 0,
+    "priorityInversions": 0,
+    "unsafeReservations": 0,
+    "rejectedAfterWork": 0,
+    "acceptedPriorityScore": 219031,
+    "residueCounts": {
+      "duplicate_intent": 22515,
+      "clean": 52468,
+      "priority_protected": 73421,
+      "geofence_conflict": 1596
+    },
+    "elapsedMs": 548,
+    "usefulQps": 95745,
+    "costPerUsefulCommit": 1,
+    "canonicalHash": "9ced24af",
+    "replayDigest": "9ced24af"
+  },
+  "replay": {
+    "hashA": "9ced24af",
+    "hashB": "9ced24af",
+    "divergence": 0
+  },
+  "interpretation": {
+    "sameUsefulReservations": true,
+    "backendAttemptReduction": 514695,
+    "backendAttemptRatio": 10.81,
+    "casConflictsEliminated": 417163,
+    "retriesEliminated": 417163,
+    "duplicateBackendAttemptsEliminated": 97274,
+    "priorityInversionsEliminated": 27305,
+    "priorityScoreGain": 71801,
+    "unsafeReservations": 0
+  }
+}

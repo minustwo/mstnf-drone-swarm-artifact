@@ -1,0 +1,603 @@
+{
+  "generatedAt": "2026-05-06T12:25:24.428Z",
+  "benchmark": "mst-nf-drone-swarm-seed-sweep",
+  "seeds": [
+    3,
+    5,
+    8,
+    13,
+    21,
+    34,
+    55,
+    89
+  ],
+  "totalPerSeed": 150000,
+  "duplicateRate": 0.06,
+  "retryRate": 0.09,
+  "runs": [
+    {
+      "seed": 3,
+      "workload": 150000,
+      "baseline": {
+        "committed": 52317,
+        "rejected": 75090,
+        "absorbed": 22593,
+        "backendAttempts": 566735,
+        "casConflicts": 416735,
+        "retries": 416735,
+        "duplicateBackendAttempts": 97635,
+        "priorityInversions": 27308,
+        "unsafeReservations": 0,
+        "rejectedAfterWork": 75090,
+        "acceptedPriorityScore": 146325,
+        "costPerUsefulCommit": 10.833,
+        "residueCounts": {
+          "clean": 52317,
+          "geofence_conflict": 1517,
+          "duplicate_intent": 22593,
+          "airspace_conflict": 73573
+        }
+      },
+      "mstnf": {
+        "committed": 52317,
+        "rejected": 75090,
+        "absorbed": 22593,
+        "backendAttempts": 52317,
+        "casConflicts": 0,
+        "retries": 0,
+        "duplicateBackendAttempts": 0,
+        "priorityInversions": 0,
+        "unsafeReservations": 0,
+        "rejectedAfterWork": 0,
+        "acceptedPriorityScore": 218216,
+        "costPerUsefulCommit": 1,
+        "residueCounts": {
+          "duplicate_intent": 22593,
+          "clean": 52317,
+          "priority_protected": 73573,
+          "geofence_conflict": 1517
+        }
+      },
+      "replayDivergence": 0,
+      "reductions": {
+        "backendAttempts": 514418,
+        "backendAttemptRatio": 10.832712120343292,
+        "casConflicts": 416735,
+        "retries": 416735,
+        "duplicateBackendAttempts": 97635,
+        "priorityInversions": 27308,
+        "rejectedAfterWork": 75090,
+        "priorityScoreGain": 71891,
+        "costPerUsefulCommit": 9.833
+      },
+      "invariants": {
+        "sameUsefulReservations": true,
+        "mstnfNoCas": true,
+        "mstnfNoRetries": true,
+        "mstnfNoDuplicateBackendAttempts": true,
+        "mstnfNoPriorityInversions": true,
+        "mstnfNoUnsafeReservations": true,
+        "replayStable": true
+      }
+    },
+    {
+      "seed": 5,
+      "workload": 150000,
+      "baseline": {
+        "committed": 52265,
+        "rejected": 75242,
+        "absorbed": 22493,
+        "backendAttempts": 567581,
+        "casConflicts": 417581,
+        "retries": 417581,
+        "duplicateBackendAttempts": 97132,
+        "priorityInversions": 27347,
+        "unsafeReservations": 0,
+        "rejectedAfterWork": 75242,
+        "acceptedPriorityScore": 146164,
+        "costPerUsefulCommit": 10.86,
+        "residueCounts": {
+          "clean": 52265,
+          "duplicate_intent": 22493,
+          "geofence_conflict": 1575,
+          "airspace_conflict": 73667
+        }
+      },
+      "mstnf": {
+        "committed": 52265,
+        "rejected": 75242,
+        "absorbed": 22493,
+        "backendAttempts": 52265,
+        "casConflicts": 0,
+        "retries": 0,
+        "duplicateBackendAttempts": 0,
+        "priorityInversions": 0,
+        "unsafeReservations": 0,
+        "rejectedAfterWork": 0,
+        "acceptedPriorityScore": 218341,
+        "costPerUsefulCommit": 1,
+        "residueCounts": {
+          "duplicate_intent": 22493,
+          "clean": 52265,
+          "priority_protected": 73667,
+          "geofence_conflict": 1575
+        }
+      },
+      "replayDivergence": 0,
+      "reductions": {
+        "backendAttempts": 515316,
+        "backendAttemptRatio": 10.859676647852291,
+        "casConflicts": 417581,
+        "retries": 417581,
+        "duplicateBackendAttempts": 97132,
+        "priorityInversions": 27347,
+        "rejectedAfterWork": 75242,
+        "priorityScoreGain": 72177,
+        "costPerUsefulCommit": 9.86
+      },
+      "invariants": {
+        "sameUsefulReservations": true,
+        "mstnfNoCas": true,
+        "mstnfNoRetries": true,
+        "mstnfNoDuplicateBackendAttempts": true,
+        "mstnfNoPriorityInversions": true,
+        "mstnfNoUnsafeReservations": true,
+        "replayStable": true
+      }
+    },
+    {
+      "seed": 8,
+      "workload": 150000,
+      "baseline": {
+        "committed": 52467,
+        "rejected": 75006,
+        "absorbed": 22527,
+        "backendAttempts": 566436,
+        "casConflicts": 416436,
+        "retries": 416436,
+        "duplicateBackendAttempts": 97005,
+        "priorityInversions": 26943,
+        "unsafeReservations": 0,
+        "rejectedAfterWork": 75006,
+        "acceptedPriorityScore": 148603,
+        "costPerUsefulCommit": 10.796,
+        "residueCounts": {
+          "clean": 52467,
+          "geofence_conflict": 1563,
+          "duplicate_intent": 22527,
+          "airspace_conflict": 73443
+        }
+      },
+      "mstnf": {
+        "committed": 52467,
+        "rejected": 75006,
+        "absorbed": 22527,
+        "backendAttempts": 52467,
+        "casConflicts": 0,
+        "retries": 0,
+        "duplicateBackendAttempts": 0,
+        "priorityInversions": 0,
+        "unsafeReservations": 0,
+        "rejectedAfterWork": 0,
+        "acceptedPriorityScore": 219792,
+        "costPerUsefulCommit": 1,
+        "residueCounts": {
+          "duplicate_intent": 22527,
+          "clean": 52467,
+          "priority_protected": 73443,
+          "geofence_conflict": 1563
+        }
+      },
+      "replayDivergence": 0,
+      "reductions": {
+        "backendAttempts": 513969,
+        "backendAttemptRatio": 10.796043227171365,
+        "casConflicts": 416436,
+        "retries": 416436,
+        "duplicateBackendAttempts": 97005,
+        "priorityInversions": 26943,
+        "rejectedAfterWork": 75006,
+        "priorityScoreGain": 71189,
+        "costPerUsefulCommit": 9.796
+      },
+      "invariants": {
+        "sameUsefulReservations": true,
+        "mstnfNoCas": true,
+        "mstnfNoRetries": true,
+        "mstnfNoDuplicateBackendAttempts": true,
+        "mstnfNoPriorityInversions": true,
+        "mstnfNoUnsafeReservations": true,
+        "replayStable": true
+      }
+    },
+    {
+      "seed": 13,
+      "workload": 150000,
+      "baseline": {
+        "committed": 52533,
+        "rejected": 74895,
+        "absorbed": 22572,
+        "backendAttempts": 566607,
+        "casConflicts": 416607,
+        "retries": 416607,
+        "duplicateBackendAttempts": 97287,
+        "priorityInversions": 27274,
+        "unsafeReservations": 0,
+        "rejectedAfterWork": 74895,
+        "acceptedPriorityScore": 147229,
+        "costPerUsefulCommit": 10.786,
+        "residueCounts": {
+          "clean": 52533,
+          "geofence_conflict": 1599,
+          "duplicate_intent": 22572,
+          "airspace_conflict": 73296
+        }
+      },
+      "mstnf": {
+        "committed": 52533,
+        "rejected": 74895,
+        "absorbed": 22572,
+        "backendAttempts": 52533,
+        "casConflicts": 0,
+        "retries": 0,
+        "duplicateBackendAttempts": 0,
+        "priorityInversions": 0,
+        "unsafeReservations": 0,
+        "rejectedAfterWork": 0,
+        "acceptedPriorityScore": 219508,
+        "costPerUsefulCommit": 1,
+        "residueCounts": {
+          "duplicate_intent": 22572,
+          "clean": 52533,
+          "priority_protected": 73296,
+          "geofence_conflict": 1599
+        }
+      },
+      "replayDivergence": 0,
+      "reductions": {
+        "backendAttempts": 514074,
+        "backendAttemptRatio": 10.78573468105762,
+        "casConflicts": 416607,
+        "retries": 416607,
+        "duplicateBackendAttempts": 97287,
+        "priorityInversions": 27274,
+        "rejectedAfterWork": 74895,
+        "priorityScoreGain": 72279,
+        "costPerUsefulCommit": 9.786
+      },
+      "invariants": {
+        "sameUsefulReservations": true,
+        "mstnfNoCas": true,
+        "mstnfNoRetries": true,
+        "mstnfNoDuplicateBackendAttempts": true,
+        "mstnfNoPriorityInversions": true,
+        "mstnfNoUnsafeReservations": true,
+        "replayStable": true
+      }
+    },
+    {
+      "seed": 21,
+      "workload": 150000,
+      "baseline": {
+        "committed": 52492,
+        "rejected": 74905,
+        "absorbed": 22603,
+        "backendAttempts": 566585,
+        "casConflicts": 416585,
+        "retries": 416585,
+        "duplicateBackendAttempts": 97397,
+        "priorityInversions": 27202,
+        "unsafeReservations": 0,
+        "rejectedAfterWork": 74905,
+        "acceptedPriorityScore": 147023,
+        "costPerUsefulCommit": 10.794,
+        "residueCounts": {
+          "clean": 52492,
+          "geofence_conflict": 1596,
+          "duplicate_intent": 22603,
+          "airspace_conflict": 73309
+        }
+      },
+      "mstnf": {
+        "committed": 52492,
+        "rejected": 74905,
+        "absorbed": 22603,
+        "backendAttempts": 52492,
+        "casConflicts": 0,
+        "retries": 0,
+        "duplicateBackendAttempts": 0,
+        "priorityInversions": 0,
+        "unsafeReservations": 0,
+        "rejectedAfterWork": 0,
+        "acceptedPriorityScore": 219041,
+        "costPerUsefulCommit": 1,
+        "residueCounts": {
+          "duplicate_intent": 22603,
+          "clean": 52492,
+          "priority_protected": 73309,
+          "geofence_conflict": 1596
+        }
+      },
+      "replayDivergence": 0,
+      "reductions": {
+        "backendAttempts": 514093,
+        "backendAttemptRatio": 10.793739998475958,
+        "casConflicts": 416585,
+        "retries": 416585,
+        "duplicateBackendAttempts": 97397,
+        "priorityInversions": 27202,
+        "rejectedAfterWork": 74905,
+        "priorityScoreGain": 72018,
+        "costPerUsefulCommit": 9.794
+      },
+      "invariants": {
+        "sameUsefulReservations": true,
+        "mstnfNoCas": true,
+        "mstnfNoRetries": true,
+        "mstnfNoDuplicateBackendAttempts": true,
+        "mstnfNoPriorityInversions": true,
+        "mstnfNoUnsafeReservations": true,
+        "replayStable": true
+      }
+    },
+    {
+      "seed": 34,
+      "workload": 150000,
+      "baseline": {
+        "committed": 52279,
+        "rejected": 75146,
+        "absorbed": 22575,
+        "backendAttempts": 567411,
+        "casConflicts": 417411,
+        "retries": 417411,
+        "duplicateBackendAttempts": 97412,
+        "priorityInversions": 27351,
+        "unsafeReservations": 0,
+        "rejectedAfterWork": 75146,
+        "acceptedPriorityScore": 146332,
+        "costPerUsefulCommit": 10.854,
+        "residueCounts": {
+          "clean": 52279,
+          "geofence_conflict": 1556,
+          "duplicate_intent": 22575,
+          "airspace_conflict": 73590
+        }
+      },
+      "mstnf": {
+        "committed": 52279,
+        "rejected": 75146,
+        "absorbed": 22575,
+        "backendAttempts": 52279,
+        "casConflicts": 0,
+        "retries": 0,
+        "duplicateBackendAttempts": 0,
+        "priorityInversions": 0,
+        "unsafeReservations": 0,
+        "rejectedAfterWork": 0,
+        "acceptedPriorityScore": 218560,
+        "costPerUsefulCommit": 1,
+        "residueCounts": {
+          "duplicate_intent": 22575,
+          "clean": 52279,
+          "priority_protected": 73590,
+          "geofence_conflict": 1556
+        }
+      },
+      "replayDivergence": 0,
+      "reductions": {
+        "backendAttempts": 515132,
+        "backendAttemptRatio": 10.85351670842977,
+        "casConflicts": 417411,
+        "retries": 417411,
+        "duplicateBackendAttempts": 97412,
+        "priorityInversions": 27351,
+        "rejectedAfterWork": 75146,
+        "priorityScoreGain": 72228,
+        "costPerUsefulCommit": 9.854
+      },
+      "invariants": {
+        "sameUsefulReservations": true,
+        "mstnfNoCas": true,
+        "mstnfNoRetries": true,
+        "mstnfNoDuplicateBackendAttempts": true,
+        "mstnfNoPriorityInversions": true,
+        "mstnfNoUnsafeReservations": true,
+        "replayStable": true
+      }
+    },
+    {
+      "seed": 55,
+      "workload": 150000,
+      "baseline": {
+        "committed": 52477,
+        "rejected": 74932,
+        "absorbed": 22591,
+        "backendAttempts": 567197,
+        "casConflicts": 417197,
+        "retries": 417197,
+        "duplicateBackendAttempts": 97277,
+        "priorityInversions": 27037,
+        "unsafeReservations": 0,
+        "rejectedAfterWork": 74932,
+        "acceptedPriorityScore": 148204,
+        "costPerUsefulCommit": 10.808,
+        "residueCounts": {
+          "clean": 52477,
+          "geofence_conflict": 1626,
+          "duplicate_intent": 22591,
+          "airspace_conflict": 73306
+        }
+      },
+      "mstnf": {
+        "committed": 52477,
+        "rejected": 74932,
+        "absorbed": 22591,
+        "backendAttempts": 52477,
+        "casConflicts": 0,
+        "retries": 0,
+        "duplicateBackendAttempts": 0,
+        "priorityInversions": 0,
+        "unsafeReservations": 0,
+        "rejectedAfterWork": 0,
+        "acceptedPriorityScore": 218593,
+        "costPerUsefulCommit": 1,
+        "residueCounts": {
+          "duplicate_intent": 22591,
+          "clean": 52477,
+          "priority_protected": 73306,
+          "geofence_conflict": 1626
+        }
+      },
+      "replayDivergence": 0,
+      "reductions": {
+        "backendAttempts": 514720,
+        "backendAttemptRatio": 10.808487527869353,
+        "casConflicts": 417197,
+        "retries": 417197,
+        "duplicateBackendAttempts": 97277,
+        "priorityInversions": 27037,
+        "rejectedAfterWork": 74932,
+        "priorityScoreGain": 70389,
+        "costPerUsefulCommit": 9.808
+      },
+      "invariants": {
+        "sameUsefulReservations": true,
+        "mstnfNoCas": true,
+        "mstnfNoRetries": true,
+        "mstnfNoDuplicateBackendAttempts": true,
+        "mstnfNoPriorityInversions": true,
+        "mstnfNoUnsafeReservations": true,
+        "replayStable": true
+      }
+    },
+    {
+      "seed": 89,
+      "workload": 150000,
+      "baseline": {
+        "committed": 52323,
+        "rejected": 75323,
+        "absorbed": 22354,
+        "backendAttempts": 566814,
+        "casConflicts": 416814,
+        "retries": 416814,
+        "duplicateBackendAttempts": 96135,
+        "priorityInversions": 27593,
+        "unsafeReservations": 0,
+        "rejectedAfterWork": 75323,
+        "acceptedPriorityScore": 145907,
+        "costPerUsefulCommit": 10.833,
+        "residueCounts": {
+          "clean": 52323,
+          "geofence_conflict": 1533,
+          "duplicate_intent": 22354,
+          "airspace_conflict": 73790
+        }
+      },
+      "mstnf": {
+        "committed": 52323,
+        "rejected": 75323,
+        "absorbed": 22354,
+        "backendAttempts": 52323,
+        "casConflicts": 0,
+        "retries": 0,
+        "duplicateBackendAttempts": 0,
+        "priorityInversions": 0,
+        "unsafeReservations": 0,
+        "rejectedAfterWork": 0,
+        "acceptedPriorityScore": 218531,
+        "costPerUsefulCommit": 1,
+        "residueCounts": {
+          "duplicate_intent": 22354,
+          "clean": 52323,
+          "priority_protected": 73790,
+          "geofence_conflict": 1533
+        }
+      },
+      "replayDivergence": 0,
+      "reductions": {
+        "backendAttempts": 514491,
+        "backendAttemptRatio": 10.832979760334844,
+        "casConflicts": 416814,
+        "retries": 416814,
+        "duplicateBackendAttempts": 96135,
+        "priorityInversions": 27593,
+        "rejectedAfterWork": 75323,
+        "priorityScoreGain": 72624,
+        "costPerUsefulCommit": 9.833
+      },
+      "invariants": {
+        "sameUsefulReservations": true,
+        "mstnfNoCas": true,
+        "mstnfNoRetries": true,
+        "mstnfNoDuplicateBackendAttempts": true,
+        "mstnfNoPriorityInversions": true,
+        "mstnfNoUnsafeReservations": true,
+        "replayStable": true
+      }
+    }
+  ],
+  "aggregates": {
+    "committedDelta": {
+      "min": 0,
+      "median": 0,
+      "mean": 0,
+      "max": 0
+    },
+    "backendAttemptReduction": {
+      "min": 513969,
+      "median": 514454.5,
+      "mean": 514526.625,
+      "max": 515316
+    },
+    "backendAttemptReductionRatio": {
+      "min": 10.786,
+      "median": 10.821,
+      "mean": 10.82,
+      "max": 10.86
+    },
+    "casConflictsEliminated": {
+      "min": 416436,
+      "median": 416774.5,
+      "mean": 416920.75,
+      "max": 417581
+    },
+    "retriesEliminated": {
+      "min": 416436,
+      "median": 416774.5,
+      "mean": 416920.75,
+      "max": 417581
+    },
+    "duplicateBackendAttemptsEliminated": {
+      "min": 96135,
+      "median": 97282,
+      "mean": 97160,
+      "max": 97635
+    },
+    "priorityInversionsEliminated": {
+      "min": 26943,
+      "median": 27291,
+      "mean": 27256.875,
+      "max": 27593
+    },
+    "rejectedAfterWorkEliminated": {
+      "min": 74895,
+      "median": 75048,
+      "mean": 75067.375,
+      "max": 75323
+    },
+    "priorityScoreGain": {
+      "min": 70389,
+      "median": 72097.5,
+      "mean": 71849.375,
+      "max": 72624
+    },
+    "costPerUsefulCommitReduction": {
+      "min": 9.786,
+      "median": 9.82,
+      "mean": 9.82,
+      "max": 9.86
+    },
+    "replayDivergenceCount": 0,
+    "invariantFailures": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "mstnf-drone-swarm-consistency-kernel",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Safe in-process drone-swarm coordination benchmark for MST-NF semantic compression.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "bench": "node src/benchmarks/run-benchmark.js",
+    "bench:sweep": "node src/benchmarks/run-seed-sweep.js",
+    "external:check": "node src/benchmarks/run-external-standard-check.js",
+    "artifact:assert": "node src/benchmarks/assert-artifact.js",
+    "verify": "npm test && npm run bench && npm run bench:sweep && npm run external:check && npm run artifact:assert"
+  }
+}

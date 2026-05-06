@@ -1,0 +1,210 @@
+{
+  "generatedAt": "2026-05-06T12:25:26.712Z",
+  "benchmark": "mst-nf-drone-swarm-external-standard-check",
+  "boundary": "Safe in-process adapter check only: no ROS, PX4, radio, hardware, autopilot, or flight-control command path.",
+  "workload": {
+    "total": 150000
+  },
+  "externalSources": {
+    "crazyswarm2": {
+      "project": "IMRCLab/crazyswarm2",
+      "inspectedCommit": "1b75fa88cbcdda8d500bf6f1f01d4ce1d5178342",
+      "utilPath": "crazyflie_py/crazyflie_py/util.py",
+      "collisionTestPath": "ros_ws/src/crazyswarm/scripts/test_collisionAvoidance.py",
+      "systemTestWorkflowPath": ".github/workflows/systemtests_sim.yml"
+    },
+    "swarmbox": {
+      "project": "postech-compsec/swarmbox",
+      "inspectedCommit": "45fce53410e415231b81cee202c9ec687ff410c4",
+      "runnerPath": "swarmbox_ws/run/execute.py",
+      "analyzerPath": "swarmbox_ws/analysis/plotter.py"
+    }
+  },
+  "mstnf": {
+    "name": "mst-nf-swarm",
+    "incoming": 150000,
+    "committed": 52468,
+    "rejected": 75017,
+    "absorbed": 22515,
+    "backendAttempts": 52468,
+    "casConflicts": 0,
+    "retries": 0,
+    "duplicateBackendAttempts": 0,
+    "priorityInversions": 0,
+    "unsafeReservations": 0,
+    "rejectedAfterWork": 0,
+    "acceptedPriorityScore": 219031,
+    "residueCounts": {
+      "duplicate_intent": 22515,
+      "clean": 52468,
+      "priority_protected": 73421,
+      "geofence_conflict": 1596
+    },
+    "elapsedMs": 603,
+    "usefulQps": 87012,
+    "costPerUsefulCommit": 1,
+    "canonicalHash": "9ced24af",
+    "replayDigest": "9ced24af"
+  },
+  "crazyswarm2": {
+    "radii": [
+      0.125,
+      0.125,
+      0.375
+    ],
+    "standard": "Crazyswarm2 simulated ellipsoid collision avoidance fixture",
+    "withoutAvoidance": {
+      "source": {
+        "project": "IMRCLab/crazyswarm2",
+        "inspectedCommit": "1b75fa88cbcdda8d500bf6f1f01d4ce1d5178342",
+        "utilPath": "crazyflie_py/crazyflie_py/util.py",
+        "collisionTestPath": "ros_ws/src/crazyswarm/scripts/test_collisionAvoidance.py",
+        "systemTestWorkflowPath": ".github/workflows/systemtests_sim.yml"
+      },
+      "radii": [
+        0.125,
+        0.125,
+        0.375
+      ],
+      "collisionThreshold": 1.97,
+      "samples": 101,
+      "collided": true,
+      "collidingSamples": 13,
+      "minScaledDistance": 0,
+      "firstCollision": {
+        "t": 2.2,
+        "pairs": [
+          {
+            "left": 0,
+            "right": 1,
+            "scaledDistance": 1.92
+          }
+        ]
+      }
+    },
+    "mstnfDeconflicted": {
+      "source": {
+        "project": "IMRCLab/crazyswarm2",
+        "inspectedCommit": "1b75fa88cbcdda8d500bf6f1f01d4ce1d5178342",
+        "utilPath": "crazyflie_py/crazyflie_py/util.py",
+        "collisionTestPath": "ros_ws/src/crazyswarm/scripts/test_collisionAvoidance.py",
+        "systemTestWorkflowPath": ".github/workflows/systemtests_sim.yml"
+      },
+      "radii": [
+        0.125,
+        0.125,
+        0.375
+      ],
+      "collisionThreshold": 1.97,
+      "samples": 101,
+      "collided": false,
+      "collidingSamples": 0,
+      "minScaledDistance": 6.4,
+      "firstCollision": null
+    },
+    "passed": true
+  },
+  "swarmbox": {
+    "requiredResultFields": [
+      "config",
+      "flight_distance",
+      "mission_duration",
+      "utilization_rate",
+      "idle_time",
+      "workload_time",
+      "workload_distance"
+    ],
+    "projection": {
+      "source": {
+        "project": "postech-compsec/swarmbox",
+        "inspectedCommit": "45fce53410e415231b81cee202c9ec687ff410c4",
+        "runnerPath": "swarmbox_ws/run/execute.py",
+        "analyzerPath": "swarmbox_ws/analysis/plotter.py"
+      },
+      "config": "mstnf-drone-swarm-in-process",
+      "flight_distance": 53323.3,
+      "mission_duration": 15.95,
+      "resultFieldTypes": {
+        "config": "string",
+        "flight_distance": "number",
+        "mission_duration": "number",
+        "utilization_rate": "object",
+        "idle_time": "object",
+        "workload_time": "object",
+        "workload_distance": "object"
+      },
+      "droneCount": 11869,
+      "sampleDroneMetrics": {
+        "drone-00000": {
+          "utilization_rate": 44.514107,
+          "idle_time": 8.85,
+          "workload_time": 7.1,
+          "workload_distance": 7.9
+        },
+        "drone-00001": {
+          "utilization_rate": 17.554859,
+          "idle_time": 13.15,
+          "workload_time": 2.8,
+          "workload_distance": 2.75
+        },
+        "drone-00002": {
+          "utilization_rate": 11.285266,
+          "idle_time": 14.15,
+          "workload_time": 1.8,
+          "workload_distance": 2
+        },
+        "drone-00003": {
+          "utilization_rate": 52.037618,
+          "idle_time": 7.65,
+          "workload_time": 8.3,
+          "workload_distance": 9.15
+        },
+        "drone-00004": {
+          "utilization_rate": 19.122257,
+          "idle_time": 12.9,
+          "workload_time": 3.05,
+          "workload_distance": 3.4
+        }
+      },
+      "mstnf_metrics": {
+        "committed": 52468,
+        "rejected": 75017,
+        "absorbed": 22515,
+        "backendAttempts": 52468,
+        "unsafeReservations": 0,
+        "replayDigest": "9ced24af"
+      }
+    },
+    "summary": {
+      "source": {
+        "project": "postech-compsec/swarmbox",
+        "inspectedCommit": "45fce53410e415231b81cee202c9ec687ff410c4",
+        "runnerPath": "swarmbox_ws/run/execute.py",
+        "analyzerPath": "swarmbox_ws/analysis/plotter.py"
+      },
+      "resultFields": [
+        "config",
+        "flight_distance",
+        "mission_duration",
+        "utilization_rate",
+        "idle_time",
+        "workload_time",
+        "workload_distance"
+      ],
+      "hasRequiredResultShape": true,
+      "flightDistance": 53323.3,
+      "missionDuration": 15.95,
+      "droneCount": 11869,
+      "averageUtilizationRate": 26.19471
+    }
+  },
+  "interpretation": {
+    "externalCollisionFixturePassed": true,
+    "uncoordinatedCrossingCollides": true,
+    "mstnfDeconflictedCrossingCollides": false,
+    "swarmboxResultShapePresent": true,
+    "unsafeReservations": 0,
+    "backendAttempts": 52468,
+    "committed": 52468
+  }
+}
