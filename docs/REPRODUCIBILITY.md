@@ -1,7 +1,8 @@
 # Reproducibility
 
-This artifact is a safe in-process benchmark for swarm coordination/admission
-semantics. It does not invoke ROS, PX4, MAVLink, radio links, autopilots,
+This artifact is a Layer B third-party evaluation artifact / evaluation
+harness for swarm coordination/admission semantics. It is not a demo
+repository. It does not invoke ROS, PX4, MAVLink, radio links, autopilots,
 hardware, navigation, evasion, targeting, or physical-drone command paths.
 
 ## Environment
@@ -62,6 +63,9 @@ of these gates fail:
 - Crazyswarm2-style uncoordinated crossing collides
 - Crazyswarm2-style MST-NF deconflicted crossing does not collide
 - SwarmBox-style result shape is present
+
+See `docs/ACCEPTANCE_CRITERIA.md` for the full reviewer-facing acceptance
+criteria.
 
 ## Expected Current Results
 

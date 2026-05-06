@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-06T12:24:49.941Z",
+  "generatedAt": "2026-05-06T12:34:35.171Z",
   "benchmark": "mst-nf-drone-swarm-coordination",
   "workload": {
     "total": 150000,
@@ -53,8 +53,8 @@
       "duplicate_intent": 22515,
       "airspace_conflict": 73421
     },
-    "elapsedMs": 190,
-    "usefulQps": 276147,
+    "elapsedMs": 206,
+    "usefulQps": 254699,
     "costPerUsefulCommit": 10.81
   },
   "mstnf": {
@@ -77,8 +77,8 @@
       "priority_protected": 73421,
       "geofence_conflict": 1596
     },
-    "elapsedMs": 548,
-    "usefulQps": 95745,
+    "elapsedMs": 649,
+    "usefulQps": 80844,
     "costPerUsefulCommit": 1,
     "canonicalHash": "9ced24af",
     "replayDigest": "9ced24af"

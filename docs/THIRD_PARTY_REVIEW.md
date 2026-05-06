@@ -1,7 +1,8 @@
 # Third-Party Review Guide
 
 This document is intended for maintainers or researchers reviewing the artifact
-independently.
+independently. The repository is a third-party evaluation artifact /
+evaluation harness, not a demo repository and not a paper appendix.
 
 ## What This Artifact Claims
 
@@ -24,6 +25,38 @@ plane.
 - It does not benchmark Crazyswarm2 or SwarmBox production systems.
 - It does not run ROS, PX4, MAVLink, Gazebo, radio links, or hardware.
 - It does not prove production-realistic latency or throughput.
+
+## Acceptance Criteria
+
+The artifact should be reviewed against five criteria:
+
+1. Reproducible
+   - `npm run verify` runs the full artifact.
+   - Seeds are fixed.
+   - Benchmark, seed-sweep, and external-standard reports are generated.
+2. Externally anchored
+   - Crazyswarm2-style ellipsoid collision fixture is present.
+   - SwarmBox-style analyzer shape projection is present.
+   - External commits and source paths are recorded.
+3. Safety bounded
+   - Not flight control.
+   - Not path planning.
+   - Not collision-avoidance certification.
+   - Not real drone control.
+   - No physical drone command path.
+4. Claim measurable
+   - Useful reservations are preserved.
+   - Backend attempts are reduced.
+   - CAS conflicts, retries, duplicate backend attempts, and priority
+     inversions are eliminated.
+   - Replay divergence is `0`.
+   - `invariantFailures = []`.
+5. Third-party falsifiable
+   - Non-zero replay divergence is a failure.
+   - Any invariant failure is a failure.
+   - Unsafe reservations greater than `0` is a failure.
+   - MST-NF deconflicted external fixture collision is a failure.
+   - Missing analyzer shape is a failure.
 
 ## External Standards Used
 

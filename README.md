@@ -1,8 +1,18 @@
-# MST-NF Drone Swarm Coordination Kernel
+# MST-NF Drone Swarm Evaluation Harness
 
-This is a safe, in-process swarm coordination benchmark. It does not implement
-real flight control, navigation, evasion, targeting, hardware integration, or
-deployable drone behavior.
+This repository is a Layer B third-party evaluation artifact for the MST-NF
+drone swarm consistency kernel. It is an evaluation harness, not a demo
+repository and not a paper appendix.
+
+Its purpose is to let an external reviewer independently verify or falsify the
+claim by cloning the repository, running `npm run verify`, inspecting the
+generated reports, checking the external-standard adapters, and confirming that
+the safety boundary has not been crossed.
+
+This is a safe, in-process swarm coordination/admission benchmark. It does not
+implement real flight control, path planning, collision-avoidance
+certification, navigation, evasion, targeting, hardware integration, real drone
+control, or deployable drone behavior.
 
 The simulated control-plane problem is:
 
@@ -46,6 +56,8 @@ For third-party reproduction, run:
 
 The third-party review package is documented in:
 
+- `docs/ACCEPTANCE_CRITERIA.md`
+- `docs/RELEASE_LEDGER.md`
 - `docs/REPRODUCIBILITY.md`
 - `docs/THIRD_PARTY_REVIEW.md`
 - `docs/SUBMISSION_NOTE.md`
@@ -59,3 +71,20 @@ The third-party review package is documented in:
   crossing does not
 - projects MST-NF decisions into the top-level SwarmBox `results.json` field
   shape documented in `docs/EXTERNAL_SWARM_SOURCE_MAP.md`
+
+## Acceptance Criteria
+
+This artifact is considered review-ready only if:
+
+- `npm run verify` completes in one command with fixed seeds
+- `reports/latest-benchmark.md`, `reports/latest-seed-sweep.md`, and
+  `reports/latest-external-standard-check.md` are regenerated
+- Crazyswarm2-style and SwarmBox-style external adapters are present
+- useful reservations are preserved while backend attempts are reduced
+- CAS conflicts, retries, duplicate backend attempts, and priority inversions
+  are eliminated in the MST-NF treatment
+- replay divergence is `0`
+- seed-sweep `invariantFailures` is `[]`
+- unsafe reservations are `0`
+- the MST-NF deconflicted external fixture does not collide
+- the SwarmBox-style analyzer shape is present

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-06T12:25:26.712Z",
+  "generatedAt": "2026-05-06T12:35:16.636Z",
   "benchmark": "mst-nf-drone-swarm-external-standard-check",
   "boundary": "Safe in-process adapter check only: no ROS, PX4, radio, hardware, autopilot, or flight-control command path.",
   "workload": {
@@ -40,8 +40,8 @@
       "priority_protected": 73421,
       "geofence_conflict": 1596
     },
-    "elapsedMs": 603,
-    "usefulQps": 87012,
+    "elapsedMs": 677,
+    "usefulQps": 77501,
     "costPerUsefulCommit": 1,
     "canonicalHash": "9ced24af",
     "replayDigest": "9ced24af"

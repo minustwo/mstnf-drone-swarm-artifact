@@ -1,7 +1,9 @@
 # Benchmark Notes
 
-This benchmark is an in-process drone-swarm coordination simulation. It is not
-a flight-control system and must not be used to control physical drones.
+This benchmark is part of a Layer B third-party evaluation artifact /
+evaluation harness for MST-NF swarm coordination/admission semantics. It is an
+in-process drone-swarm coordination simulation. It is not a flight-control
+system and must not be used to control physical drones.
 
 Boundary clauses:
 

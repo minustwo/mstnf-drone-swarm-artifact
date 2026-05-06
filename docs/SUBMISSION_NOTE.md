@@ -6,15 +6,16 @@ review request, not as an upstream merge request.
 
 ## Subject
 
-Request for review: external semantic coordination benchmark using
-Crazyswarm2/SwarmBox-inspired swarm standards
+Request for review: third-party evaluation harness for semantic swarm
+coordination using Crazyswarm2/SwarmBox-inspired standards
 
 ## Body
 
 Hello,
 
-We are preparing an independent benchmark artifact for a semantic consistency
-kernel called MST-NF. The artifact is not a flight-control system and does not
+We are preparing a third-party evaluation artifact / evaluation harness for a
+semantic consistency kernel called MST-NF. This is not a demo repository and
+not a paper appendix. The artifact is not a flight-control system and does not
 invoke ROS, PX4, radio links, autopilots, hardware, or physical-drone command
 paths.
 
@@ -47,6 +48,8 @@ We are asking for review of the mapping, not asking to merge code upstream:
 - Is the SwarmBox analyzer field projection useful enough for artifact review?
 - Are the boundary clauses clear enough to avoid confusion with flight control?
 - Is there a better external simulation test we should target next?
+- Do the acceptance criteria in `docs/ACCEPTANCE_CRITERIA.md` make the artifact
+  independently falsifiable enough for third-party evaluation?
 
 Reproduction command:
 
@@ -57,6 +60,8 @@ Reproduction command:
 The key docs are:
 
 - `docs/EXTERNAL_SWARM_SOURCE_MAP.md`
+- `docs/ACCEPTANCE_CRITERIA.md`
+- `docs/RELEASE_LEDGER.md`
 - `docs/REPRODUCIBILITY.md`
 - `docs/THIRD_PARTY_REVIEW.md`
 - `BENCHMARK_NOTES.md`
